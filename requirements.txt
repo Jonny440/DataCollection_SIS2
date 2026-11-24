@@ -1,0 +1,6 @@
+requests>=2.31
+pandas>=2.2
+numpy>=1.26
+pandera>=0.20
+kafka-python>=2.0
+matplotlib>=3.8

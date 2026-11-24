@@ -1,0 +1,27 @@
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*.docx
+
+# Local working documents and assignment files
+*.docx
+SIS_2_Project_Assignment_Sheet.docx
+
+# Generated pipeline intermediates
+data/consumed_complaints.csv
+data/valid_complaints.csv
+data/invalid_validation_tests.csv
+data/clean_complaints.csv
+
+# Docker and runtime logs
+*.log
+
+# Only the final submission PDF belongs in report/
+report/report_ZhanibekBatyrbekov_final.pdf
